@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Đăng Ký</title>
+  <style>
+    /* Cấu hình chung cho toàn bộ trang */
+    * {
+      box-sizing: border-box; /* Giúp tính toán kích thước padding không làm phình khung */
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f5f7; /* Nền xám nhạt toàn trang */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Khung thẻ Form chính màu trắng */
+    .register-card {
+      background-color: #ffffff;
+      width: 380px;
+      padding: 35px 30px;
+      border-radius: 12px; /* Bo góc khung form */
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Tạo bóng mờ nhẹ quanh form */
+    }
+
+    /* Tiêu đề "Đăng Ký" */
+    .register-card h2 {
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      color: #000000;
+      margin-bottom: 25px;
+    }
+
+    /* Mỗi nhóm nhãn + ô nhập */
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    /* Nhãn tên ô nhập */
+    .form-group label {
+      display: block;
+      font-size: 16px;
+      font-weight: bold;
+      color: #000000;
+      margin-bottom: 8px;
+    }
+
+    /* Định dạng ô nhập liệu (Input) */
+    .form-group input {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 15px;
+      border: 1px solid #dcdcdc; /* Viền ô màu xám mảnh */
+      border-radius: 8px; /* Bo góc ô nhập */
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    /* Hiệu ứng khi bấm chuột vào ô nhập (Focus) */
+    .form-group input:focus {
+      border-color: #007bff;
+    }
+
+    /* Nút Đăng Ký màu xanh */
+    .btn-submit {
+      width: 100%;
+      background-color: #007bff; /* Màu xanh lá/xanh dương chuẩn */
+      color: #ffffff;
+      border: none;
+      padding: 13px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px; /* Bo góc nút */
+      cursor: pointer;
+      margin-top: 5px;
+      transition: background-color 0.2s;
+    }
+
+    /* Hiệu ứng rê chuột qua nút */
+    .btn-submit:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Khung chứa Form Đăng Ký -->
+  <div class="register-card">
+    <h2>Đăng Ký</h2>
+
+    <form action="#" method="POST">
+      <!-- Tên -->
+      <div class="form-group">
+        <label for="name">Tên:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <!-- Mật khẩu -->
+      <div class="form-group">
+        <label for="password">Mật khẩu:</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+
+      <!-- Nút Đăng ký -->
+      <button type="submit" class="btn-submit">Đăng Ký</button>
+    </form>
+  </div>
+
+</body>
+</html>
